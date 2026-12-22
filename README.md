@@ -1,4 +1,4 @@
 # -apanacollege-demo
 this is my first git 
 <br>
-Author  - amit mamale
+Author  - amit mamale (Student)
